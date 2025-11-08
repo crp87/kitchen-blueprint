@@ -1,0 +1,18 @@
+export default {
+  chicken: { calories: 239, protein: 27.3, carbs: 0, fat: 13.6 },
+  beef: { calories: 250, protein: 26, carbs: 0, fat: 15 },
+  pork: { calories: 242, protein: 27, carbs: 0, fat: 14 },
+  egg: { calories: 155, protein: 13, carbs: 1.1, fat: 11 },
+  potato: { calories: 77, protein: 2, carbs: 17, fat: 0.1 },
+  rice: { calories: 130, protein: 2.4, carbs: 28, fat: 0.3 },
+  pasta: { calories: 131, protein: 5, carbs: 25, fat: 1.1 },
+  tofu: { calories: 76, protein: 8, carbs: 1.9, fat: 4.8 },
+  lentil: { calories: 116, protein: 9, carbs: 20, fat: 0.4 },
+  chickpea: { calories: 164, protein: 8.9, carbs: 27.4, fat: 2.6 },
+  cheese: { calories: 402, protein: 25, carbs: 1.3, fat: 33 },
+  milk: { calories: 42, protein: 3.4, carbs: 5, fat: 1 },
+  butter: { calories: 717, protein: 0.9, carbs: 0.1, fat: 81 },
+  sugar: { calories: 387, protein: 0, carbs: 100, fat: 0 },
+  banana: { calories: 89, protein: 1.1, carbs: 23, fat: 0.3 },
+  avocado: { calories: 160, protein: 2, carbs: 9, fat: 15 },
+};
